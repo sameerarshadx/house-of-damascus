@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The House of Damascus · البيت الدمشقي · Syrian Restaurant, Limerick</title>
+<meta name="description" content="The House of Damascus: Syrian cuisine, charcoal grill, fire barbecue and pizza at 5 Parnell Street, Limerick. Dine in, takeaway and delivery.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e0a07">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/hero-damascus.jpg">
+<style>
+:root{
+  --night:#0e0a07; --walnut:#1a120c; --walnut2:#241910;
+  --gold:#d6b16b; --gold2:#f1d9a0; --goldd:#9b7a3e;
+  --emerald:#1c4a3c; --emerald2:#123329;
+  --jasmine:#f6f0e4; --stone:#e7d9bf; --muted:#b9ab94;
+  --gg:linear-gradient(100deg,#a8823f 0%,#f3dca4 38%,#c79a4f 62%,#f0d595 100%);
+  --arch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140' preserveAspectRatio='none'%3E%3Cpath d='M0 140V58C0 30 26 20 50 0c24 20 50 30 50 58v82z'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--jasmine);font-family:Jost,system-ui,sans-serif;font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.ar{font-family:Amiri,serif;direction:rtl}
+.ruqaa{font-family:Amiri,serif;direction:rtl;font-weight:700}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.05;letter-spacing:.01em}
+.gold{background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.wrap{width:min(1180px,90vw);margin:0 auto}
+.arch{-webkit-mask:var(--arch) center/100% 100% no-repeat;mask:var(--arch) center/100% 100% no-repeat}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:15px 26px;border-radius:999px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;transition:transform .3s,background .3s,color .3s}
+.btn-gold{background:var(--gg);color:#1a1108}
+.btn-line{border:1px solid rgba(214,177,107,.55);color:var(--gold2)}
+.btn:hover{transform:translateY(-2px)}
+.btn-line:hover{background:rgba(214,177,107,.12)}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.star{width:14px;height:14px;display:inline-block;background:var(--gold);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0l2.6 5.7L20.5 3.5l-2.2 5.9L24 12l-5.7 2.6 2.2 5.9-5.9-2.2L12 24l-2.6-5.7-5.9 2.2 2.2-5.9L0 12l5.7-2.6L3.5 3.5l5.9 2.2z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0l2.6 5.7L20.5 3.5l-2.2 5.9L24 12l-5.7 2.6 2.2 5.9-5.9-2.2L12 24l-2.6-5.7-5.9 2.2 2.2-5.9L0 12l5.7-2.6L3.5 3.5l5.9 2.2z'/%3E%3C/svg%3E") center/contain no-repeat;vertical-align:middle}
+.rule{display:flex;align-items:center;gap:14px;color:var(--gold)}
+.rule:before,.rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,rgba(214,177,107,.7),transparent)}
+/* ablaq: striped Damascene stone */
+.ablaq{height:22px;background:repeating-linear-gradient(180deg,#e7d9bf 0 5px,#16100b 5px 10px,#e7d9bf 10px 11px,#b98d4c 11px 12px)}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 5vw;transition:background .4s,padding .4s,backdrop-filter .4s}
+header.solid{background:rgba(14,10,7,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 5vw;border-bottom:1px solid rgba(214,177,107,.15)}
+.brand{display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:Marcellus,serif;font-weight:400;font-size:17px;letter-spacing:.14em;text-transform:uppercase}
+.brand span{font-family:Amiri,serif;color:var(--gold);font-size:15px;margin-top:4px}
+nav{display:flex;align-items:center;gap:34px;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+nav a.l{opacity:.8;transition:opacity .3s}
+nav a.l:hover{opacity:1;color:var(--gold2)}
+nav .btn{padding:11px 20px;font-size:12px}
+
+/* hero */
+#hero{position:relative;height:100svh;min-height:620px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:40% 50%;transform:scale(1.12);animation:kb 22s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero-bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 50% 52%,rgba(14,10,7,.55),rgba(14,10,7,0) 80%),linear-gradient(180deg,rgba(14,10,7,.55) 0%,rgba(14,10,7,0) 22%,rgba(14,10,7,.05) 60%,var(--night) 100%)}
+.hero-in{position:relative;z-index:3;padding:0 6vw;margin-top:4vh}
+.hero-in .ruqaa{font-size:clamp(38px,6vw,70px);line-height:1.25;margin-bottom:6px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
+.hero-in h1{text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.hero-in h1 .gold{filter:drop-shadow(0 6px 26px rgba(0,0,0,.55))}
+.hero-in h1{font-size:clamp(46px,9.4vw,138px);text-transform:uppercase;letter-spacing:.04em;line-height:.95}
+.hero-in h1 small{display:block;font-size:.34em;letter-spacing:.42em;color:var(--stone);margin-bottom:.35em}
+.hero-in .tags{margin:26px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;font-size:12.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--stone)}
+.hero-in .tags i{font-style:normal;color:var(--gold)}
+.hero-cta{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.badge{position:absolute;z-index:3;bottom:4.5vh;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--stone);white-space:nowrap}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(214,177,107,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(214,177,107,0)}100%{box-shadow:0 0 0 0 rgba(214,177,107,0)}}
+
+/* ticker */
+.ticker{background:#120d09;border-block:1px solid rgba(214,177,107,.2);overflow:hidden;padding:20px 0}
+.ticker .track{display:flex;width:max-content;gap:48px;animation:tick 38s linear infinite;align-items:center}
+.ticker span{font-family:Marcellus,serif;font-size:clamp(22px,3vw,34px);letter-spacing:.06em;white-space:nowrap;color:var(--stone)}
+.ticker span.ar{font-family:Amiri,serif;color:var(--gold)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.pad{padding:clamp(90px,13vw,170px) 0}
+
+/* house intro */
+#house .grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,7vw,110px);align-items:center}
+.house-img{position:relative;aspect-ratio:100/135;width:100%;max-width:470px;justify-self:center}
+.house-img .arch{position:absolute;inset:0;overflow:hidden}
+.house-img img{width:100%;height:120%;object-fit:cover;object-position:60% 50%}
+.house-img:before{content:"";position:absolute;inset:-14px;border:1px solid rgba(214,177,107,.45);-webkit-mask:none;border-radius:0;clip-path:none;background:none;z-index:-1;
+  -webkit-mask:var(--arch) center/100% 100% no-repeat;mask:var(--arch) center/100% 100% no-repeat;background:linear-gradient(var(--gold),var(--goldd));opacity:.5}
+.house-img:after{content:"";position:absolute;inset:-13px;z-index:-1;-webkit-mask:var(--arch) center/100% 100% no-repeat;mask:var(--arch) center/100% 100% no-repeat;background:var(--night);transform:scale(.996)}
+.house-txt .big-ar{font-family:Amiri,serif;font-weight:700;font-size:clamp(52px,6.6vw,92px);line-height:1.2;direction:rtl;text-align:left;display:block;white-space:nowrap}
+.house-txt h2{font-size:clamp(34px,4.6vw,62px);margin:14px 0 26px}
+.house-txt p{color:#d9cdb8;max-width:52ch}
+.house-txt p+p{margin-top:16px}
+.facts{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(214,177,107,.25)}
+.facts div{padding:20px 14px 0 0}
+.facts b{display:block;font-family:Marcellus,serif;font-weight:400;font-size:19px;color:var(--gold2);margin-bottom:4px}
+.facts span{font-size:14px;color:var(--muted);line-height:1.45;display:block}
+
+/* fire */
+#fire{background:radial-gradient(ellipse 60% 50% at 70% 50%,rgba(170,80,20,.18),transparent 70%),var(--walnut)}
+#fire .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,7vw,100px);align-items:center}
+#fire h2{font-size:clamp(40px,5.6vw,78px);margin:16px 0 22px}
+#fire .lead{color:#d9cdb8;max-width:46ch}
+.steps{margin-top:40px;display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:64px 1fr;gap:6px 18px;padding:20px 0;border-top:1px solid rgba(214,177,107,.18);opacity:.38;transition:opacity .5s}
+.step.on{opacity:1}
+.step .n{font-family:Marcellus,serif;font-size:30px;color:var(--gold);grid-row:span 2;line-height:1}
+.step h3{font-size:24px}
+.step p{font-size:15px;color:var(--muted)}
+.step .bar{grid-column:2;height:2px;background:rgba(214,177,107,.15);margin-top:10px;overflow:hidden}
+.step .bar i{display:block;height:100%;width:0;background:var(--gg)}
+.phone{position:relative;width:min(380px,82vw);aspect-ratio:9/16;justify-self:center;border-radius:200px 200px 26px 26px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 1px rgba(214,177,107,.35),0 0 0 10px #120d09,0 0 0 11px rgba(214,177,107,.25)}
+.phone video{width:100%;height:100%;object-fit:cover}
+.phone .tag{position:absolute;left:16px;bottom:16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;background:rgba(14,10,7,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:8px 12px;border-radius:99px;color:var(--stone)}
+
+/* menu */
+#menu .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:56px;flex-wrap:wrap}
+#menu h2{font-size:clamp(40px,5.6vw,78px);margin-top:16px}
+#menu .head p{max-width:40ch;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{position:relative}
+.card .ph{position:relative;aspect-ratio:100/140;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.07)}
+.card .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(14,10,7,.85))}
+.card .ph .ar{position:absolute;left:0;right:0;bottom:18px;text-align:center;z-index:2;font-size:28px;color:var(--gold2)}
+.card h3{font-size:25px;margin:22px 0 8px;text-align:center}
+.card p{font-size:15px;color:var(--muted);text-align:center;padding:0 6px;line-height:1.5}
+.card .own{position:absolute;top:22%;left:50%;transform:translateX(-50%);z-index:2;font-size:10px;letter-spacing:.24em;text-transform:uppercase;background:rgba(14,10,7,.55);border:1px solid rgba(214,177,107,.4);padding:6px 10px;border-radius:99px;color:var(--gold2);white-space:nowrap;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.serve{margin-top:64px;display:flex;justify-content:center;gap:clamp(20px,5vw,70px);flex-wrap:wrap;font-family:Marcellus,serif;font-size:clamp(20px,2.4vw,28px);color:var(--stone)}
+.serve span{display:flex;align-items:center;gap:14px}
+.note{text-align:center;color:var(--muted);font-size:15px;margin-top:22px}
+
+/* doorway */
+#door{height:240vh;background:var(--night)}
+#door .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+#door .wall{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#1d140d 0 18px,#2a1d12 18px 22px,#140e09 22px 26px);opacity:.9}
+#door .wall:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 20%,var(--night) 78%)}
+.portal{position:relative;width:min(40vw,330px);aspect-ratio:100/140;will-change:transform;z-index:2}
+.portal .arch{position:absolute;inset:0;overflow:hidden;background:#000}
+.portal video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.door-txt{position:absolute;z-index:3;text-align:center;bottom:9vh;left:0;right:0;padding:0 6vw;pointer-events:none}
+.door-txt h2{font-size:clamp(34px,5vw,66px)}
+.door-top{position:absolute;z-index:3;top:13vh;left:0;right:0;text-align:center}
+.door-cap{position:absolute;z-index:3;inset:auto 0 0 0;text-align:center;opacity:0;padding:22vh 6vw 9vh;background:linear-gradient(180deg,transparent,rgba(14,10,7,.75) 45%,rgba(14,10,7,.92))}
+.door-cap h2{font-size:clamp(34px,5vw,66px);text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.door-cap p{color:var(--stone);margin-top:10px;text-shadow:0 2px 16px rgba(0,0,0,.8)}
+
+/* inside gallery */
+#inside{padding-top:clamp(70px,9vw,120px)}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;align-items:start}
+.g{position:relative}
+.g .ph{overflow:hidden;position:relative}
+.g img{width:100%;height:100%;object-fit:cover}
+.g figcaption{margin-top:14px;display:flex;gap:12px;align-items:baseline}
+.g figcaption b{font-family:Marcellus,serif;font-weight:400;font-size:20px}
+.g figcaption span{font-size:14px;color:var(--muted)}
+.g1{grid-column:1/6}.g1 .ph{aspect-ratio:100/140}
+.g2{grid-column:6/13;margin-top:12vw}.g2 .ph{aspect-ratio:4/3;border-radius:4px}
+.g3{grid-column:2/6;margin-top:-4vw}.g3 .ph{aspect-ratio:1/1;border-radius:50%}
+.g4{grid-column:8/12;margin-top:3vw}.g4 .ph{aspect-ratio:100/140}
+
+/* damascus */
+#damascus{background:linear-gradient(180deg,var(--night),var(--emerald2) 30%,var(--emerald2) 70%,var(--night))}
+#damascus .intro{text-align:center;max-width:780px;margin:0 auto 70px}
+#damascus h2{font-size:clamp(40px,5.6vw,80px);margin:18px 0 22px}
+#damascus .intro p{color:#d6d0bf}
+.compare{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(16px,3vw,40px);align-items:center}
+.compare figure .ph{aspect-ratio:4/3;overflow:hidden;border-radius:6px;position:relative}
+.compare figure img{width:100%;height:100%;object-fit:cover}
+.compare figcaption{margin-top:14px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+.compare figcaption span{display:block;letter-spacing:0;text-transform:none;font-size:15px;color:#cfc8b6;margin-top:4px}
+.compare .mid{font-family:Amiri,serif;font-weight:700;font-size:clamp(40px,5vw,70px);color:var(--gold)}
+.strip{margin-top:90px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.strip figure .ph{aspect-ratio:3/4;overflow:hidden;position:relative}
+.strip img{width:100%;height:118%;object-fit:cover}
+.strip figcaption{margin-top:14px}
+.strip figcaption b{font-family:Marcellus,serif;font-weight:400;font-size:22px;display:block}
+.strip figcaption span{font-size:15px;color:#cfc8b6}
+
+/* visit */
+#visit .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,100px);align-items:center}
+.round{position:relative;width:min(440px,80vw);aspect-ratio:1;justify-self:center}
+.round img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.round:before{content:"";position:absolute;inset:-16px;border-radius:50%;border:1px solid rgba(214,177,107,.5)}
+.round:after{content:"";position:absolute;inset:-34px;border-radius:50%;border:1px dashed rgba(214,177,107,.25);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.round .stamp{position:absolute;right:-4%;bottom:6%;width:118px;height:118px;border-radius:50%;background:var(--gg);color:#1a1108;display:grid;place-items:center;text-align:center;font-family:Marcellus,serif;font-size:15px;line-height:1.15;letter-spacing:.08em;text-transform:uppercase;transform:rotate(-12deg);box-shadow:0 18px 40px -10px rgba(0,0,0,.7)}
+#visit h2{font-size:clamp(40px,5.6vw,78px);margin:16px 0 28px}
+.addr{font-family:Marcellus,serif;font-size:clamp(22px,2.4vw,30px);line-height:1.35}
+.addr .ar{font-size:.85em;color:var(--gold);display:block;margin-top:6px}
+.info{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:22px 30px;border-top:1px solid rgba(214,177,107,.25);padding-top:26px}
+.info b{display:block;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:6px}
+.info span{color:#ddd1bc;font-size:16px}
+.visit-cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.map{margin-top:clamp(60px,8vw,100px);height:clamp(300px,42vw,460px);border-radius:8px;overflow:hidden;border:1px solid rgba(214,177,107,.25)}
+.map iframe{width:100%;height:100%;border:0;filter:invert(90%) hue-rotate(180deg) sepia(25%) saturate(.9) brightness(.95) contrast(.95)}
+
+/* footer */
+footer{padding:clamp(80px,10vw,130px) 0 120px;text-align:center;overflow:hidden}
+footer .huge{font-family:Amiri,serif;font-weight:700;white-space:nowrap;font-size:clamp(58px,17vw,250px);line-height:1.15;direction:rtl}
+footer .en{font-family:Marcellus,serif;letter-spacing:.42em;text-transform:uppercase;font-size:clamp(14px,1.6vw,20px);color:var(--stone);margin-top:6px}
+footer .row{margin-top:46px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+footer .row a:hover{color:var(--gold2)}
+footer .credit{margin-top:34px;font-size:12px;color:#7d715f}
+
+/* mobile sticky bar */
+.mbar{display:none}
+
+/* reveals */
+.rv{opacity:0;transform:translateY(34px)}
+.no-js .rv,.reduce .rv{opacity:1;transform:none}
+
+@media (max-width:960px){
+  nav a.l{display:none}
+  #house .grid,#fire .grid,#visit .grid{grid-template-columns:1fr}
+  .house-img{max-width:360px;width:78vw}
+  .house-txt .big-ar{text-align:center}
+  .house-txt{text-align:center}
+  .house-txt p{margin-left:auto;margin-right:auto}
+  .facts{text-align:left}
+  #fire .phone{order:-1}
+  .cards{grid-template-columns:repeat(2,1fr);gap:28px 16px}
+  .gal{grid-template-columns:1fr 1fr;gap:16px}
+  .g1,.g2,.g3,.g4{grid-column:auto;margin-top:0}
+  .g2{grid-column:1/3}.g2 .ph{aspect-ratio:4/3}
+  .g3{margin-top:0}
+  .compare{grid-template-columns:1fr}
+  .compare .mid{text-align:center;line-height:1}
+  .strip{grid-template-columns:1fr 1fr;gap:16px}
+  .strip figure:last-child{grid-column:1/3}
+  .strip figure:last-child .ph{aspect-ratio:16/10}
+  #visit .round{order:-1}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  header{padding:14px 5vw}
+  .brand b{font-size:14px;letter-spacing:.1em}
+  .brand span{font-size:13px}
+  nav .btn{display:none}
+  .hero-in{margin-top:-2vh}
+  .hero-in h1 small{letter-spacing:.32em}
+  .hero-in .tags{font-size:11px;letter-spacing:.2em;gap:6px 12px}
+  .hero-cta .btn{padding:14px 22px;font-size:12px}
+  .badge{bottom:96px;font-size:10.5px;letter-spacing:.2em}
+  .facts{grid-template-columns:1fr;}
+  .facts div{padding:16px 0;border-bottom:1px solid rgba(214,177,107,.15)}
+  .g figcaption{flex-direction:column;gap:2px}
+  .card h3{font-size:20px;margin-top:16px}
+  .hero-bg:after{background:radial-gradient(ellipse 95% 45% at 50% 48%,rgba(14,10,7,.62),rgba(14,10,7,0) 85%),linear-gradient(180deg,rgba(14,10,7,.55) 0%,rgba(14,10,7,0) 22%,rgba(14,10,7,.1) 60%,var(--night) 100%)}
+  .card p{font-size:13.5px}
+  .card .ph .ar{font-size:22px;bottom:12px}
+  .card .own{font-size:9px;letter-spacing:.16em;padding:5px 8px}
+  .serve{gap:18px;font-size:18px}
+  .serve span{gap:8px}
+  .portal{width:58vw}
+  .info{grid-template-columns:1fr}
+  .round .stamp{width:96px;height:96px;font-size:12px;right:-2%}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;transform:translateY(140%);transition:transform .5s}
+  .mbar.show{transform:none}
+  .mbar a{justify-content:center;padding:15px 10px;font-size:12px;box-shadow:0 14px 30px -8px rgba(0,0,0,.8)}
+  .mbar .btn-line{background:rgba(14,10,7,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  footer{padding-bottom:130px}
+}
+@media (prefers-reduced-motion:reduce){.hero-bg img{animation:none;transform:none}.ticker .track{animation-duration:120s}}
+</style>
+</head>
+<body class="no-js">
+<div class="grain" aria-hidden="true"></div>
+
+<header id="top">
+  <a href="#hero" class="brand" aria-label="The House of Damascus, home"><b>House of Damascus</b><span>البيت الدمشقي</span></a>
+  <nav>
+    <a class="l" href="#house">The House</a>
+    <a class="l" href="#menu">Menu</a>
+    <a class="l" href="#inside">Inside</a>
+    <a class="l" href="#visit">Visit</a>
+    <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=5+Parnell+St,+Limerick+V94+RX47" target="_blank" rel="noopener">Directions</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"><img src="media/hero-damascus.jpg" alt="Old Damascus at sunset, with the minarets and dome of the Umayyad Mosque" fetchpriority="high"></div>
+  <div class="hero-in">
+    <div class="ruqaa gold hl">البيت الدمشقي</div>
+    <h1 class="hl"><small>The House of</small><span class="gold">Damascus</span></h1>
+    <div class="tags hl"><span>Syrian Cuisine</span><i>✦</i><span>Charcoal Grill</span><i>✦</i><span>Fire Barbecue</span><i>✦</i><span>Pizza</span></div>
+    <div class="hero-cta hl">
+      <a class="btn btn-gold" href="#menu">See what's cooking</a>
+      <a class="btn btn-line" href="#visit">Find us</a>
+    </div>
+  </div>
+  <div class="badge hl"><span class="dot"></span>Opening soon · 5 Parnell St, Limerick</div>
+</section>
+
+<div class="ablaq" aria-hidden="true"></div>
+<div class="ticker" aria-hidden="true"><div class="track" id="track">
+  <span>Ahlan wa sahlan</span><span class="star"></span><span class="ar">أهلاً وسهلاً</span><span class="star"></span><span>Welcome to the house</span><span class="star"></span><span>From Damascus to Limerick</span><span class="star"></span><span class="ar">من الشام إلى ليمريك</span><span class="star"></span>
+</div></div>
+
+<!-- THE HOUSE -->
+<section id="house" class="pad">
+  <div class="wrap grid">
+    <div class="house-img rv">
+      <div class="arch"><img data-par src="media/px-d3.jpg" alt="A traditional Damascene courtyard house with striped stone walls and a fountain" loading="lazy"></div>
+    </div>
+    <div class="house-txt">
+      <span class="big-ar gold rv">البيت الدمشقي</span>
+      <div class="eyebrow rv">Our name, in Arabic</div>
+      <h2 class="rv">Means “the Damascene&nbsp;house.”</h2>
+      <p class="rv">In old Damascus, the best houses look plain from the street. Step through the door and there's a courtyard: striped black-and-cream stone, a fountain, jasmine climbing the walls, and a table that always has room for one more.</p>
+      <p class="rv">That's the feeling we've brought to Parnell Street. Syrian cooking, charcoal and open fire, and the warm Syrian welcome. Everyone who walks in is a guest.</p>
+      <div class="facts rv">
+        <div><b>Ablaq stone</b><span>The striped walls of every old Damascus house</span></div>
+        <div><b>Yasmin al-Sham</b><span>Damascus is called the city of jasmine</span></div>
+        <div><b>Karam</b><span>Syrian generosity: nobody leaves hungry</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRE -->
+<section id="fire" class="pad">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow rv">Fire barbecue · شواء</div>
+      <h2 class="rv">Turned slowly <span class="gold">over the fire.</span></h2>
+      <p class="lead rv">Our rotisserie, filmed in our own kitchen on Parnell Street. Whole chickens, marinated the Syrian way, turning until the skin goes deep gold. Then straight into warm bread.</p>
+      <div class="steps" id="steps">
+        <div class="step rv" data-a="0" data-b="5.5"><span class="n">01</span><h3>On the spit</h3><p>Marinated birds, loaded and turning</p><div class="bar"><i></i></div></div>
+        <div class="step rv" data-a="5.5" data-b="14"><span class="n">02</span><h3>Turned till golden</h3><p>Slow heat, basting, that crackling skin</p><div class="bar"><i></i></div></div>
+        <div class="step rv" data-a="14" data-b="17.9"><span class="n">03</span><h3>Wrapped in bread</h3><p>Off the fire and into warm Arabic bread</p><div class="bar"><i></i></div></div>
+      </div>
+    </div>
+    <div class="phone rv">
+      <video id="fireVid" muted playsinline loop preload="none" poster="media/fire-poster.jpg" data-src="media/fire.mp4"></video>
+      <span class="tag">Filmed at the house</span>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="pad">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow rv">The menu · قائمة الطعام</div><h2 class="rv">Four ways <span class="gold">to eat Syrian.</span></h2></div>
+      <p class="rv">Straight from the sign over our door. The full menu lands on opening day, so follow us on TikTok for the first look.</p>
+    </div>
+    <div class="cards">
+      <article class="card rv"><div class="ph arch"><img src="media/px-f2.jpg" alt="A Syrian mezze spread with hummus, falafel and flatbread" loading="lazy"><span class="ar">مطبخ سوري</span></div><h3>Syrian Cuisine</h3><p>Home-style Damascus cooking. Mezze, warm bread, and dishes made for sharing.</p></article>
+      <article class="card rv"><div class="ph arch"><img src="media/px-f6.jpg" alt="Meat skewers grilling over charcoal" loading="lazy"><span class="ar">مشاوي على الفحم</span></div><h3>Charcoal Grill</h3><p>Skewers over real charcoal, under our hand-beaten copper hood.</p></article>
+      <article class="card rv"><div class="ph arch"><img src="media/chicken1.jpg" alt="Golden rotisserie chickens turning in the House of Damascus oven" loading="lazy"><span class="own">Our kitchen</span><span class="ar">شواء على النار</span></div><h3>Fire Barbecue</h3><p>Whole chickens on the spit, wrapped hot in Arabic bread.</p></article>
+      <article class="card rv"><div class="ph arch"><img src="media/px-pizza.jpg" alt="Pizzas shared across a table" loading="lazy" style="object-position:30% 60%"><span class="ar">بيتزا</span></div><h3>Family Pizzeria</h3><p>Pizzas for the whole table, for nights in or out.</p></article>
+    </div>
+    <div class="serve rv"><span><i class="star"></i>Dine in</span><span><i class="star"></i>Takeaway</span><span><i class="star"></i>Delivery</span></div>
+  </div>
+</section>
+
+<!-- DOORWAY -->
+<section id="door" aria-label="Step inside">
+  <div class="stick">
+    <div class="wall"></div>
+    <div class="door-top"><div class="eyebrow">Step inside · تفضّل</div></div>
+    <div class="portal" id="portal"><div class="arch"><video id="insideVid" muted playsinline loop preload="none" poster="media/inside-poster.jpg" data-src="media/inside.mp4"></video></div></div>
+    <div class="door-txt" id="doorTxt"><h2>Come in, <span class="gold">you're home.</span></h2></div>
+    <div class="door-cap" id="doorCap"><h2>Old Damascus <span class="gold">on every wall.</span></h2><p>Walnut slats, living greenery and paintings of the old city.</p></div>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<section id="inside" class="pad">
+  <div class="wrap">
+    <div class="gal">
+      <figure class="g g1 rv"><div class="ph arch"><img data-par src="media/palmyra.jpg" alt="Paintings of a Damascus courtyard and the columns of Palmyra on the walnut-slat wall" loading="lazy"></div><figcaption><b>The old city</b><span>Paintings of Damascus and Palmyra</span></figcaption></figure>
+      <figure class="g g2 rv"><div class="ph"><img data-par src="media/chairs.jpg" alt="Emerald velvet chairs at a black marble table with gold legs" loading="lazy" style="object-position:50% 60%"></div><figcaption><b>Emerald & marble</b><span>Velvet seats, black marble, gold</span></figcaption></figure>
+      <figure class="g g3 rv"><div class="ph"><img src="media/hood.jpg" alt="Engraved copper hood over the charcoal grill" loading="lazy" style="object-position:50% 40%"></div><figcaption><b>The copper hood</b><span>Engraved, right over the charcoal</span></figcaption></figure>
+      <figure class="g g4 rv"><div class="ph arch"><img data-par src="media/counter-ar.jpg" alt="The House of Damascus counter artwork with the Damascus Sword monument" loading="lazy"></div><figcaption><b>The counter</b><span>Damascus at night, with the Sword</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DAMASCUS -->
+<section id="damascus" class="pad">
+  <div class="wrap">
+    <div class="intro">
+      <div class="eyebrow rv">الشام · Al-Sham</div>
+      <h2 class="rv">The oldest city <span class="gold">still standing.</span></h2>
+      <p class="rv">People have lived in Damascus for thousands of years, and they've been cooking there just as long. Syrians call it al-Sham. It's the city of jasmine, of the Umayyad Mosque and the covered souqs, and of food made slowly and shared freely. The paintings on our walls are of home.</p>
+    </div>
+    <div class="compare">
+      <figure class="rv"><div class="ph"><img src="media/umayyad-painting.jpg" alt="Painting of the Umayyad Mosque courtyard hanging in the House of Damascus" loading="lazy"></div><figcaption>On our wall<span>The Umayyad Mosque, painted, on Parnell Street</span></figcaption></figure>
+      <div class="mid rv"><span class="star" style="width:34px;height:34px"></span></div>
+      <figure class="rv"><div class="ph"><img src="media/px-d5.jpg" alt="The courtyard of the Umayyad Mosque in Damascus" loading="lazy"></div><figcaption>The real thing<span>The Umayyad Mosque, Damascus</span></figcaption></figure>
+    </div>
+    <div class="strip">
+      <figure class="rv"><div class="ph"><img data-par src="media/px-d4.jpg" alt="The street leading to Al-Hamidiyah Souq in Damascus at dusk" loading="lazy"></div><figcaption><b>Souq al-Hamidiyah</b><span>Where Damascus does its shopping</span></figcaption></figure>
+      <figure class="rv"><div class="ph"><img data-par src="media/px-d6.jpg" alt="A narrow stone alley in Old Damascus" loading="lazy"></div><figcaption><b>The old alleys</b><span>Behind every door, a courtyard</span></figcaption></figure>
+      <figure class="rv"><div class="ph"><img data-par src="media/px-d1.jpg" alt="Roman columns framing the dome of the Umayyad Mosque" loading="lazy"></div><figcaption><b>Umayyad Mosque</b><span>The heart of the old city</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" class="pad">
+  <div class="wrap">
+    <div class="grid">
+      <div class="round rv"><img src="media/front-round.jpg" alt="The House of Damascus shopfront sign on Parnell Street, Limerick" loading="lazy"><div class="stamp">Opening<br>soon</div></div>
+      <div>
+        <div class="eyebrow rv">Visit · زورونا</div>
+        <h2 class="rv">Find us on <span class="gold">Parnell Street.</span></h2>
+        <p class="addr rv">5 Parnell Street, Prior's-Land<br>Limerick V94 RX47<span class="ar">٥ شارع بارنيل، ليمريك</span></p>
+        <div class="info rv">
+          <div><b>Opening</b><span>Very soon. The date goes up on our TikTok first</span></div>
+          <div><b>Eat your way</b><span>Dine in · Takeaway · Delivery</span></div>
+          <div><b>Nearby</b><span>Minutes from Colbert Station and the city centre</span></div>
+          <div><b>Follow</b><span><a href="https://www.tiktok.com/@house.of.damascus4" target="_blank" rel="noopener">@house.of.damascus4</a></span></div>
+        </div>
+        <div class="visit-cta rv">
+          <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=5+Parnell+St,+Limerick+V94+RX47" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn-line" href="https://www.tiktok.com/@house.of.damascus4" target="_blank" rel="noopener">Follow on TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="map rv"><iframe title="Map to The House of Damascus, 5 Parnell Street, Limerick" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=5+Parnell+St,+Limerick+V94+RX47&z=16&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<div class="ablaq" aria-hidden="true"></div>
+<footer>
+  <div class="huge gold rv">البيت الدمشقي</div>
+  <div class="en rv">The House of Damascus</div>
+  <div class="rule wrap rv" style="margin-top:34px;max-width:420px"><span class="star"></span></div>
+  <div class="row">
+    <a href="#menu">Menu</a><a href="#inside">Inside</a><a href="#visit">5 Parnell St, Limerick</a><a href="https://www.tiktok.com/@house.of.damascus4" target="_blank" rel="noopener">TikTok</a>
+  </div>
+  <p class="credit">Photos of Damascus and some dishes via Pexels. Kitchen and interior footage from our own TikTok.</p>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=5+Parnell+St,+Limerick+V94+RX47" target="_blank" rel="noopener">Directions</a>
+  <a class="btn btn-line" href="#menu">Menu</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+  const body=document.body; body.classList.remove('no-js');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce) body.classList.add('reduce');
+  const hasG=window.gsap&&window.ScrollTrigger;
+  if(!hasG){document.querySelectorAll('.rv').forEach(e=>{e.style.opacity=1;e.style.transform='none'});}
+  else gsap.registerPlugin(ScrollTrigger);
+
+  // smooth scroll
+  let lenis=null;
+  if(window.Lenis&&!reduce){
+    lenis=new Lenis({lerp:.1,smoothWheel:true});
+    if(hasG){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);}
+    else{const r=t=>{lenis.raf(t);requestAnimationFrame(r)};requestAnimationFrame(r);}
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:a.getAttribute('href')==='#hero'?0:-60});}}));
+  }
+
+  // header + mobile bar
+  const hd=document.getElementById('top'), mb=document.getElementById('mbar');
+  const onS=()=>{const y=scrollY;hd.classList.toggle('solid',y>40);mb.classList.toggle('show',y>innerHeight*.7&&y<document.body.scrollHeight-innerHeight*1.4);};
+  addEventListener('scroll',onS,{passive:true});onS();
+
+  // ticker duplicate
+  const tr=document.getElementById('track'); tr.innerHTML+=tr.innerHTML;
+
+  if(hasG){
+    // hero intro
+    gsap.from('.hl',{y:40,opacity:0,duration:1.3,ease:'power3.out',stagger:.12,delay:.15});
+    gsap.to('.hero-in',{yPercent:-18,opacity:0,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.to('.hero-bg',{yPercent:18,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+
+    // reveals
+    ScrollTrigger.batch('.rv',{start:'top 88%',once:true,onEnter:b=>gsap.to(b,{opacity:1,y:0,duration:1.1,ease:'power3.out',stagger:.1})});
+
+    // parallax images inside frames
+    document.querySelectorAll('[data-par]').forEach(im=>{
+      gsap.fromTo(im,{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:im.parentElement,start:'top bottom',end:'bottom top',scrub:true}});
+    });
+
+    // doorway: arch grows until you're inside
+    const portal=document.getElementById('portal');
+    const need=()=>{const r=portal.getBoundingClientRect();return Math.max(innerWidth/r.width*1.25,innerHeight/r.height*1.6)};
+    const tl=gsap.timeline({scrollTrigger:{trigger:'#door',start:'top top',end:'bottom bottom',scrub:.6,invalidateOnRefresh:true}});
+    tl.to('#doorTxt',{opacity:0,y:-30,duration:.25},0)
+      .fromTo(portal,{scale:1},{scale:()=>need(),ease:'power2.in',duration:.75},0.05)
+      .to('.door-top',{opacity:0,duration:.2},0.1)
+      .to('#doorCap',{opacity:1,duration:.2},0.78)
+      .to({}, {duration:.2});
+  }
+
+  // lazy videos (play only when visible)
+  const vids=[...document.querySelectorAll('video[data-src]')];
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    const v=e.target;
+    if(e.isIntersecting){ if(!v.src){v.src=v.dataset.src;} v.play().catch(()=>{}); }
+    else v.pause();
+  }),{rootMargin:'200px'});
+  vids.forEach(v=>io.observe(v));
+
+  // fire steps follow the video
+  const fv=document.getElementById('fireVid'), steps=[...document.querySelectorAll('#steps .step')];
+  const upd=()=>{const t=fv.currentTime;steps.forEach(s=>{const a=+s.dataset.a,b=+s.dataset.b,on=t>=a&&t<b;s.classList.toggle('on',on);s.querySelector('.bar i').style.width=(t>=b?100:on?((t-a)/(b-a)*100):0)+'%';});requestAnimationFrame(upd)};
+  steps[0].classList.add('on'); requestAnimationFrame(upd);
+})();
+</script>
+</body>
+</html>
