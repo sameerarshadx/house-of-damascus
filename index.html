@@ -137,34 +137,23 @@ section{position:relative}
 .serve span{display:flex;align-items:center;gap:14px}
 .note{text-align:center;color:var(--muted);font-size:15px;margin-top:22px}
 
-/* doorway */
-#door{height:240vh;background:var(--night)}
-#door .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
-#door .wall{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#1d140d 0 18px,#2a1d12 18px 22px,#140e09 22px 26px);opacity:.9}
-#door .wall:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 20%,var(--night) 78%)}
-.portal{position:relative;width:min(40vw,330px);aspect-ratio:100/140;will-change:transform;z-index:2}
-.portal .arch{position:absolute;inset:0;overflow:hidden;background:#000}
-.portal video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.door-txt{position:absolute;z-index:3;text-align:center;bottom:9vh;left:0;right:0;padding:0 6vw;pointer-events:none}
-.door-txt h2{font-size:clamp(34px,5vw,66px)}
-.door-top{position:absolute;z-index:3;top:13vh;left:0;right:0;text-align:center}
-.door-cap{position:absolute;z-index:3;inset:auto 0 0 0;text-align:center;opacity:0;padding:22vh 6vw 9vh;background:linear-gradient(180deg,transparent,rgba(14,10,7,.75) 45%,rgba(14,10,7,.92))}
-.door-cap h2{font-size:clamp(34px,5vw,66px);text-shadow:0 4px 30px rgba(0,0,0,.6)}
-.door-cap p{color:var(--stone);margin-top:10px;text-shadow:0 2px 16px rgba(0,0,0,.8)}
-
-/* inside gallery */
-#inside{padding-top:clamp(70px,9vw,120px)}
-.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;align-items:start}
-.g{position:relative}
-.g .ph{overflow:hidden;position:relative}
-.g img{width:100%;height:100%;object-fit:cover}
-.g figcaption{margin-top:14px;display:flex;gap:12px;align-items:baseline}
-.g figcaption b{font-family:Marcellus,serif;font-weight:400;font-size:20px}
-.g figcaption span{font-size:14px;color:var(--muted)}
-.g1{grid-column:1/6}.g1 .ph{aspect-ratio:100/140}
-.g2{grid-column:6/13;margin-top:12vw}.g2 .ph{aspect-ratio:4/3;border-radius:4px}
-.g3{grid-column:2/6;margin-top:-4vw}.g3 .ph{aspect-ratio:1/1;border-radius:50%}
-.g4{grid-column:8/12;margin-top:3vw}.g4 .ph{aspect-ratio:100/140}
+/* your way: stacked cards */
+#ways{padding:clamp(90px,12vw,150px) 0 clamp(60px,8vw,100px)}
+#ways .head{text-align:center;margin-bottom:clamp(40px,6vw,70px)}
+#ways h2{font-size:clamp(40px,5.6vw,78px);margin-top:16px}
+.stack{position:relative}
+.way{position:sticky;top:calc(84px + var(--i)*20px);height:min(74vh,640px);margin-bottom:6vh;border-radius:28px;overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr;background:linear-gradient(135deg,#21170f,#140e09);border:1px solid rgba(214,177,107,.28);box-shadow:0 -20px 60px -20px rgba(0,0,0,.9);transform-origin:50% 0;will-change:transform}
+.way:last-child{margin-bottom:0}
+.way .txt{padding:clamp(28px,4vw,60px);display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.way .num{font-family:Marcellus,serif;font-size:clamp(70px,9vw,130px);line-height:.9;opacity:.9}
+.way .ar{font-size:clamp(24px,2.4vw,32px);color:var(--gold);margin:14px 0 4px;text-align:left}
+.way h3{font-size:clamp(36px,4.4vw,62px);margin:4px 0 16px}
+.way p{color:#d9cdb8;max-width:34ch;font-size:clamp(16px,1.3vw,19px)}
+.way .btn{margin-top:28px;align-self:flex-start}
+.way .ph{position:relative;overflow:hidden}
+.way .ph img{width:100%;height:100%;object-fit:cover}
+.way .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1b130c 0%,rgba(27,19,12,0) 30%)}
+.way .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;z-index:3}
 
 /* visit */
 #visit .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,100px);align-items:center}
@@ -209,10 +198,6 @@ footer .credit{margin-top:34px;font-size:12px;color:#7d715f}
   .facts{text-align:left}
   #fire .phone{order:-1}
   .cards{grid-template-columns:repeat(2,1fr);gap:28px 16px}
-  .gal{grid-template-columns:1fr 1fr;gap:16px}
-  .g1,.g2,.g3,.g4{grid-column:auto;margin-top:0}
-  .g2{grid-column:1/3}.g2 .ph{aspect-ratio:4/3}
-  .g3{margin-top:0}
   #visit .round{order:-1}
 }
 @media (max-width:600px){
@@ -228,15 +213,19 @@ footer .credit{margin-top:34px;font-size:12px;color:#7d715f}
   .badge{bottom:96px;font-size:10.5px;letter-spacing:.2em}
   .facts{grid-template-columns:1fr;}
   .facts div{padding:16px 0;border-bottom:1px solid rgba(214,177,107,.15)}
-  .g figcaption{flex-direction:column;gap:2px}
   .card h3{font-size:20px;margin-top:16px}
   .hero-bg:after{background:radial-gradient(ellipse 95% 45% at 50% 48%,rgba(14,10,7,.62),rgba(14,10,7,0) 85%),linear-gradient(180deg,rgba(14,10,7,.55) 0%,rgba(14,10,7,0) 22%,rgba(14,10,7,.1) 60%,var(--night) 100%)}
   .card p{font-size:13.5px}
   .card .ph .ar{font-size:22px;bottom:12px}
   .card .own{font-size:9px;letter-spacing:.16em;padding:5px 8px}
-  .serve{gap:18px;font-size:18px}
-  .serve span{gap:8px}
-  .portal{width:58vw}
+  .way{grid-template-columns:1fr;grid-template-rows:46% 54%;height:min(70svh,600px);top:calc(72px + var(--i)*14px);border-radius:22px}
+  .way .ph{order:-1}
+  .way .ph:after{background:linear-gradient(0deg,#1b130c 0%,rgba(27,19,12,0) 40%)}
+  .way .txt{padding:6px 24px 26px;justify-content:flex-start}
+  .way .num{font-size:54px}
+  .way .ar{margin-top:8px}
+  .way h3{margin-bottom:10px}
+  .way .btn{margin-top:18px}
   .info{grid-template-columns:1fr}
   .round .stamp{width:96px;height:96px;font-size:12px;right:-2%}
   .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;transform:translateY(140%);transition:transform .5s}
@@ -256,7 +245,7 @@ footer .credit{margin-top:34px;font-size:12px;color:#7d715f}
   <nav>
     <a class="l" href="#house">The House</a>
     <a class="l" href="#menu">Menu</a>
-    <a class="l" href="#inside">Inside</a>
+    <a class="l" href="#ways">Order</a>
     <a class="l" href="#visit">Visit</a>
     <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=5+Parnell+St,+Limerick+V94+RX47" target="_blank" rel="noopener">Directions</a>
   </nav>
@@ -287,7 +276,7 @@ footer .credit{margin-top:34px;font-size:12px;color:#7d715f}
 <section id="house" class="pad">
   <div class="wrap grid">
     <div class="house-img rv">
-      <div class="arch"><img data-par src="media/chairs.jpg" alt="Emerald velvet chairs at a black marble table inside The House of Damascus" loading="lazy" style="object-position:50% 60%"></div>
+      <div class="arch"><img data-par src="media/booths.jpg" alt="Emerald velvet booths and marble tables inside The House of Damascus" loading="lazy" style="object-position:30% 100%"></div>
     </div>
     <div class="house-txt">
       <span class="big-ar gold rv">البيت الدمشقي</span>
@@ -336,28 +325,17 @@ footer .credit{margin-top:34px;font-size:12px;color:#7d715f}
       <article class="card rv"><div class="ph arch"><img src="media/chicken1.jpg" alt="Golden rotisserie chickens turning in the House of Damascus oven" loading="lazy"><span class="own">Our kitchen</span><span class="ar">شواء على النار</span></div><h3>Fire Barbecue</h3><p>Whole chickens on the spit, wrapped hot in Arabic bread.</p></article>
       <article class="card rv"><div class="ph arch"><img src="media/px-pizza.jpg" alt="Pizzas shared across a table" loading="lazy" style="object-position:30% 60%"><span class="ar">بيتزا</span></div><h3>Family Pizzeria</h3><p>Pizzas for the whole table, for nights in or out.</p></article>
     </div>
-    <div class="serve rv"><span><i class="star"></i>Dine in</span><span><i class="star"></i>Takeaway</span><span><i class="star"></i>Delivery</span></div>
-  </div>
+      </div>
 </section>
 
-<!-- DOORWAY -->
-<section id="door" aria-label="Step inside">
-  <div class="stick">
-    <div class="wall"></div>
-    <div class="door-top"><div class="eyebrow">Step inside · تفضّل</div></div>
-    <div class="portal" id="portal"><div class="arch"><video id="insideVid" muted playsinline loop preload="none" poster="media/inside-poster.jpg" data-src="media/inside.mp4"></video></div></div>
-    <div class="door-cap" id="doorCap"><h2>Walnut, velvet <span class="gold">and marble.</span></h2><p>Emerald seats, living greenery and paintings on every wall.</p></div>
-  </div>
-</section>
-
-<!-- INSIDE -->
-<section id="inside" class="pad">
+<!-- YOUR WAY -->
+<section id="ways">
   <div class="wrap">
-    <div class="gal">
-      <figure class="g g1 rv"><div class="ph arch"><img data-par src="media/palmyra.jpg" alt="Paintings hanging on the walnut-slat wall" loading="lazy"></div><figcaption><b>On the walls</b><span>Paintings from Syria</span></figcaption></figure>
-      <figure class="g g2 rv"><div class="ph"><img data-par src="media/umayyad-painting.jpg" alt="A large painting of a mosque courtyard on the wall at The House of Damascus" loading="lazy"></div><figcaption><b>The paintings</b><span>Hand-painted scenes from home</span></figcaption></figure>
-      <figure class="g g3 rv"><div class="ph"><img src="media/hood.jpg" alt="Engraved copper hood over the charcoal grill" loading="lazy" style="object-position:50% 40%"></div><figcaption><b>The copper hood</b><span>Engraved, right over the charcoal</span></figcaption></figure>
-      <figure class="g g4 rv"><div class="ph arch"><img data-par src="media/counter-ar.jpg" alt="The House of Damascus counter artwork with the Damascus Sword monument" loading="lazy"></div><figcaption><b>The counter</b><span>Our own artwork, in gold</span></figcaption></figure>
+    <div class="head"><div class="eyebrow rv">Dine in · Takeaway · Delivery</div><h2 class="rv">However you're <span class="gold">eating tonight.</span></h2></div>
+    <div class="stack">
+      <article class="way" style="--i:0"><div class="txt"><span class="num gold">01</span><span class="ar">تفضّلوا</span><h3>Sit down</h3><p>Emerald booths, marble tables and room for the whole family. Stay as long as you like.</p><a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=5+Parnell+St,+Limerick+V94+RX47" target="_blank" rel="noopener">Get directions</a></div><div class="ph"><img src="media/chairs.jpg" alt="Emerald velvet chairs at a black marble table at The House of Damascus" loading="lazy" style="object-position:50% 65%"></div><div class="shade"></div></article>
+      <article class="way" style="--i:1"><div class="txt"><span class="num gold">02</span><span class="ar">سفري</span><h3>Take it away</h3><p>Hot off the spit and wrapped in Arabic bread, ready to go.</p><a class="btn btn-gold" href="#menu">See the menu</a></div><div class="ph"><img src="media/wrap.jpg" alt="A whole rotisserie chicken on Arabic bread, ready to wrap" loading="lazy" style="object-position:50% 85%"></div><div class="shade"></div></article>
+      <article class="way" style="--i:2"><div class="txt"><span class="num gold">03</span><span class="ar">توصيل</span><h3>Delivered</h3><p>Can't make it to Parnell Street? We deliver, straight to your door.</p><a class="btn btn-gold" href="https://www.tiktok.com/@house.of.damascus4" target="_blank" rel="noopener">Follow for opening day</a></div><div class="ph"><img src="media/px-wrap.jpg" alt="A chicken wrap in foil, ready to eat" loading="lazy"></div><div class="shade"></div></article>
     </div>
   </div>
 </section>
@@ -394,7 +372,7 @@ footer .credit{margin-top:34px;font-size:12px;color:#7d715f}
   <div class="en rv">The House of Damascus</div>
   <div class="rule wrap rv" style="margin-top:34px;max-width:420px"><span class="star"></span></div>
   <div class="row">
-    <a href="#menu">Menu</a><a href="#inside">Inside</a><a href="#visit">5 Parnell St, Limerick</a><a href="https://www.tiktok.com/@house.of.damascus4" target="_blank" rel="noopener">TikTok</a>
+    <a href="#menu">Menu</a><a href="#ways">Order</a><a href="#visit">5 Parnell St, Limerick</a><a href="https://www.tiktok.com/@house.of.damascus4" target="_blank" rel="noopener">TikTok</a>
   </div>
   <p class="credit">Some photos via Pexels. Kitchen and interior footage from our own TikTok.</p>
 </footer>
@@ -447,14 +425,13 @@ footer .credit{margin-top:34px;font-size:12px;color:#7d715f}
       gsap.fromTo(im,{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:im.parentElement,start:'top bottom',end:'bottom top',scrub:true}});
     });
 
-    // doorway: arch grows until you're inside
-    const portal=document.getElementById('portal');
-    const need=()=>{const r=portal.getBoundingClientRect();return Math.max(innerWidth/r.width*1.25,innerHeight/r.height*1.6)};
-    const tl=gsap.timeline({scrollTrigger:{trigger:'#door',start:'top top',end:'bottom bottom',scrub:.6,invalidateOnRefresh:true}});
-    tl.fromTo(portal,{scale:1},{scale:()=>need(),ease:'power2.in',duration:.75},0.05)
-      .to('.door-top',{opacity:0,duration:.2},0.1)
-      .to('#doorCap',{opacity:1,duration:.2},0.78)
-      .to({}, {duration:.2});
+    // stacked cards: earlier cards sink back as the next one arrives
+    const ways=[...document.querySelectorAll('.way')];
+    ways.slice(0,-1).forEach((w,i)=>{
+      const nx=ways[i+1];
+      gsap.timeline({scrollTrigger:{trigger:nx,start:'top bottom',end:'top '+(innerWidth<600?72:84)+'px',scrub:true}})
+        .to(w,{scale:.93,ease:'none'},0).to(w.querySelector('.shade'),{opacity:.45,ease:'none'},0);
+    });
   }
 
   // lazy videos (play only when visible)
